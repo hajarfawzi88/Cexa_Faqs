@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-06-21T08:42:38.690005+00:00",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "total_messages": 44,
+  "total_clusters": 4,
+  "noise_messages": 20,
+  "total_faqs": 3,
+  "faqs": [
+    {
+      "cluster_id": 2,
+      "message_count": 10,
+      "is_faq": true,
+      "question": "ما هي الخدمات التي تقدمونها؟",
+      "user_intent": "يسأل",
+      "summary": "يسأل المستخدمون عن الخدمات المتاحة.",
+      "example_phrases": [
+        "ايه الخدمات الي بتقدموها",
+        "What are the available services ?"
+      ],
+      "keywords": [
+        "خدمات",
+        "services"
+      ],
+      "sample_messages": [
+        "ايه الخدمات الي بتقدموها",
+        "انت بتعمل ايه",
+        "انت ممكن تساعدني ازاي"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "message_count": 5,
+      "is_faq": true,
+      "question": "ما هي خدمات الشركة؟",
+      "user_intent": "يسأل",
+      "summary": "يسأل المستخدم عن خدمات الشركة.",
+      "example_phrases": [
+        "اه قولي مين اللي شغالين في ال ai في الشركة",
+        "ايوة هي شغالة ايه في الشركة"
+      ],
+      "keywords": [
+        "خدمات",
+        "شركة"
+      ],
+      "sample_messages": [
+        "اه قولي مين اللي شغالين في ال ai في الشركة",
+        "يا عم الحج عايزة اعرف مين اصحاب الشركة دي",
+        "ايوة هي شغالة ايه في الشركة"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "message_count": 4,
+      "is_faq": true,
+      "question": "ما هي خدمات شركة qualidev؟",
+      "user_intent": "يسأل",
+      "summary": "يسأل المستخدم عن خدمات الشركة.",
+      "example_phrases": [
+        "قولي انت مرفوع ف مكان ليه علاقة ب qualidev ؟",
+        "ما تشتمني شتيمة ليها علاقة ب qualidev"
+      ],
+      "keywords": [
+        "خدمات",
+        "qualidev"
+      ],
+      "sample_messages": [
+        "قولي انت مرفوع ف مكان ليه علاقة ب qualidev ؟",
+        "ما تشتمني شتيمة ليها علاقة ب qualidev",
+        "انت prodaction فين ف qualidev"
+      ]
+    }
+  ]
+}

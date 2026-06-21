@@ -1,0 +1,589 @@
+{
+  "generated_at": "2026-06-21T08:04:33.853487+00:00",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "total_messages": 563,
+  "total_clusters": 39,
+  "noise_messages": 387,
+  "faqs": [
+    {
+      "cluster_id": 37,
+      "message_count": 17,
+      "question": "ما هي الخدمات أو المنتجات التي تقدمونها؟",
+      "keywords": [
+        "خدمات",
+        "Products",
+        "خدمات العملاء",
+        "Customer Services"
+      ],
+      "sample_messages": [
+        "قوليلي كده أنتوا بتقدموا إيه؟",
+        "قوليلي كده أنت؟ هو أنتم بتقدموا إيه مثلا؟",
+        "قوليلي كده إنتي عندك ايه؟"
+      ]
+    },
+    {
+      "cluster_id": 28,
+      "message_count": 12,
+      "question": "لماذا لا يرغب العملاء في معرفة المزيد من المعلومات؟",
+      "keywords": [
+        "عدم اهتمام",
+        "عدم رغبة",
+        "disinterest",
+        "unwillingness"
+      ],
+      "sample_messages": [
+        "لا. لا. خلاص. مش عايزة أعرف حاجة.",
+        "خلاص. مش عايزة أعرف.",
+        "لا خلاص مش عايز أعرف حاجة."
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "message_count": 10,
+      "question": "ما هي الخدمات السحابية؟",
+      "keywords": [
+        "خدمات سحابية",
+        "Cloud Services"
+      ],
+      "sample_messages": [
+        "إيه الخدمات السحابية دي؟",
+        "مساء الخير. ممكن تقولي لي يعني إيه خدمات سحابية؟",
+        "ايه؟ هي الخدمات السحابية دي؟"
+      ]
+    },
+    {
+      "cluster_id": 15,
+      "message_count": 8,
+      "question": "ماذا تحتاجون أو ماذا ترغبون في الحصول عليه؟",
+      "keywords": [
+        "احتياجات",
+        "needs"
+      ],
+      "sample_messages": [
+        "عايزة ايه؟",
+        "عايزة ايه يعني؟",
+        "عايزاه ايه؟"
+      ]
+    },
+    {
+      "cluster_id": 20,
+      "message_count": 7,
+      "question": "كيف يمكنني مساعدتك اليوم؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "آه، أهلا وسهلا.",
+        "اهلا وسهلا.",
+        "أهلا وسهلا."
+      ]
+    },
+    {
+      "cluster_id": 32,
+      "message_count": 7,
+      "question": "هل يمكنني الحصول على معلومات إضافية حول الموضوع الذي أستفسر عنه؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "لا. لا خلاص، اسكتي.",
+        "لا. لا خلاص. اسكتي.",
+        "لا لا خلاص اسكتي."
+      ]
+    },
+    {
+      "cluster_id": 38,
+      "message_count": 7,
+      "question": "ما هي خدماتكم المتاحة؟",
+      "keywords": [
+        "خدمات",
+        "services",
+        "استفسار",
+        "inquiry"
+      ],
+      "sample_messages": [
+        "مساء الخير. ممكن تقولي لي خدماتكم إيه؟",
+        "مساء الخير. ممكن تقولي خدماتكو إيه؟",
+        "مساء الخير، عرفيني كده؟ خدماتكم إيه؟"
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "message_count": 6,
+      "question": "هل يمكنك توضيح المشكلة التي تواجهها؟",
+      "keywords": [
+        "مشكلة",
+        "Problem",
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "لا معنديش اي حد انا كويسة؟",
+        "أنا مش عارفة؟",
+        "يعني؟ والله إني كويسة الحمد لله."
+      ]
+    },
+    {
+      "cluster_id": 23,
+      "message_count": 6,
+      "question": "كيف حالك يا ولي أو وليه؟",
+      "keywords": [
+        "حال",
+        "كيف حالك",
+        "How are you",
+        "Well-being"
+      ],
+      "sample_messages": [
+        "أهلا يا ولي. ازيك؟",
+        "أهلا يا وليه.",
+        "أهلا يا ولي."
+      ]
+    },
+    {
+      "cluster_id": 29,
+      "message_count": 6,
+      "question": "ما هي جودة المنتجات المتاحة وما هي المعلومات حول كوليديف؟",
+      "keywords": [
+        "جودة",
+        "كوليديف",
+        "Quality",
+        "Colidiv"
+      ],
+      "sample_messages": [
+        "ألو. إزيك عامل إيه؟",
+        "ألو. إزيك عاملة إيه؟",
+        "ألو. ألو. إزيك عامل إيه؟"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "message_count": 5,
+      "question": "هل لديكم حجز متاح للاحتفال بعيد الميلاد في يوم 35؟",
+      "keywords": [
+        "عيد ميلاد",
+        "Birthday",
+        "حجز",
+        "Booking"
+      ],
+      "sample_messages": [
+        "أنا عندي عيد ميلاد يوم 35، إنتي فاهمة يعني إيه؟ 35؟",
+        "أنا عندي عيد ميلاد، عندي عيد ميلاد يوم 35.",
+        "عيد ميلادى يوم 35؟"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "message_count": 5,
+      "question": "هل يمكنني التأكد من أنني أستطيع سماعك بوضوح؟",
+      "keywords": [
+        "سماع",
+        "Audio",
+        "تواصل",
+        "Communication"
+      ],
+      "sample_messages": [
+        "سمعني كده؟",
+        "سامعني كده؟",
+        "سمعاني."
+      ]
+    },
+    {
+      "cluster_id": 30,
+      "message_count": 5,
+      "question": "ما هي المعلومات المتاحة عن كوليديف؟",
+      "keywords": [
+        "كوليديف",
+        "Colidiv",
+        "معلومات",
+        "Information"
+      ],
+      "sample_messages": [
+        "قوليلي كده المعلومات عن كوليديف؟",
+        "طب قوليلي كده؟ معلومات عن كوليديف؟",
+        "أنا كده معلومات عن كوليديف؟"
+      ]
+    },
+    {
+      "cluster_id": 36,
+      "message_count": 5,
+      "question": "كيف يمكنني التواصل مع خدمة الدعم؟",
+      "keywords": [
+        "تواصل",
+        "Contact",
+        "دعم",
+        "Support"
+      ],
+      "sample_messages": [
+        "ألو. ألو. حول.",
+        "ألو. ألو. ألو. حول.",
+        "ألو، حول."
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "message_count": 4,
+      "question": "هل يمكنكم توضيح معلوماتكم أو خدماتكم بشكل أفضل؟",
+      "keywords": [
+        "معلومات",
+        "Services",
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "You are.",
+        "I am.",
+        "Are you all."
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "message_count": 4,
+      "question": "هل يمكنك توضيح استفسارك بشكل أكبر؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "yes؟",
+        "*****؟",
+        "I do؟"
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "message_count": 4,
+      "question": "كيف يمكنني مساعدتك اليوم؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry",
+        "مساعدة",
+        "Help"
+      ],
+      "sample_messages": [
+        "Hello thank you.",
+        "Thank you.",
+        "No, thank you."
+      ]
+    },
+    {
+      "cluster_id": 25,
+      "message_count": 4,
+      "question": "ما هو الوقت المناسب للرد على رسائل واتساب في المساء؟",
+      "keywords": [
+        "مساء",
+        "Evening"
+      ],
+      "sample_messages": [
+        "مساء النور.",
+        "مساء الخير.",
+        "مساء الخير؟"
+      ]
+    },
+    {
+      "cluster_id": 33,
+      "message_count": 4,
+      "question": "هل يمكنني الحصول على معلومات إضافية حول الموضوع؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "ماشي؟ ماشي خلاص اسكتي.",
+        "ماشي. اسكتي خلاص.",
+        "ماشي ماشي، خلاص اسكتي."
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "message_count": 3,
+      "question": "هل يمكنكم تأكيد استلام رسالتي؟",
+      "keywords": [
+        "استلام",
+        "Confirmation"
+      ],
+      "sample_messages": [
+        "Yeah.",
+        "Mm-hmm.",
+        "oh yep."
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "message_count": 3,
+      "question": "هل يمكن توضيح كيفية استخدام مايكروسوفت في هذا السياق؟",
+      "keywords": [
+        "مايكروسوفت",
+        "Microsoft",
+        "استخدام",
+        "usage"
+      ],
+      "sample_messages": [
+        "مايكروسوفت مثل ا.",
+        "آه آه مايكروسوفت مثلا برضه؟",
+        "اييه؟ أيوا على مايكروسوفت مثلا؟"
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "message_count": 3,
+      "question": "هل يمكنني الحصول على مزيد من المعلومات حول الموضوع الذي تسأل عنه؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "بس يا بت.",
+        "بس يا ريت.",
+        "بس. بس أنت تقولي."
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "message_count": 3,
+      "question": "هل يمكنك التحدث بالعربية بدلاً من الإنجليزية؟",
+      "keywords": [
+        "دعم العملاء",
+        "Customer support",
+        "لغة",
+        "Language"
+      ],
+      "sample_messages": [
+        "هو إنتي إللي بتكلميني إنجليزي يا وليه؟",
+        "هو أنت بتتكلم انجليزي؟",
+        "ما انت ما قولتليش اولاني؟ قوليلي قوليلي بالعربي انت قلت لي بالانجليزي؟"
+      ]
+    },
+    {
+      "cluster_id": 19,
+      "message_count": 3,
+      "question": "ما هو الموضوع الذي تسأل عنه؟",
+      "keywords": [
+        "استفسار",
+        "موضوع",
+        "Inquiry",
+        "Subject"
+      ],
+      "sample_messages": [
+        "إيه؟",
+        "إيه.",
+        "إيه ال إيه؟"
+      ]
+    },
+    {
+      "cluster_id": 24,
+      "message_count": 3,
+      "question": "ما هي معلومات شركة كواليتيف؟",
+      "keywords": [
+        "كواليتيف",
+        "Qualitative"
+      ],
+      "sample_messages": [
+        "لا. لا قوليلي كدة معلومات عن كواليتيف؟",
+        "آه، قوليلي كل المعلومات عن كواليتيف كده؟",
+        "بالنسبة لشركة كواليتي، كلمني عنها أكتر؟"
+      ]
+    },
+    {
+      "cluster_id": 26,
+      "message_count": 3,
+      "question": "كيف يمكنني المساعدة أو إكمال الطلب الخاص بك؟",
+      "keywords": [
+        "مساعدة",
+        "طلب",
+        "Support",
+        "Request"
+      ],
+      "sample_messages": [
+        "ماشي، تفضلي.",
+        "ماشي، اتفضلي.",
+        "ماشي، كمل."
+      ]
+    },
+    {
+      "cluster_id": 27,
+      "message_count": 3,
+      "question": "هل ترغب في الحصول على مساعدة إضافية أو معلومات حول خدماتنا؟",
+      "keywords": [
+        "مساعدة",
+        "Help",
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "لا، لا، ما تساعدنيش، شكرا.",
+        "لا، لا، شكرا.",
+        "لا، لا، مش مهتمة، شكرا."
+      ]
+    },
+    {
+      "cluster_id": 31,
+      "message_count": 3,
+      "question": "هل تم الانتهاء من الموضوع الذي استفسرت عنه؟",
+      "keywords": [
+        "خلاص",
+        "finished",
+        "استفسار",
+        "inquiry"
+      ],
+      "sample_messages": [
+        "خلاص؟",
+        "خلاص؟ خلاص؟",
+        "خلاص."
+      ]
+    },
+    {
+      "cluster_id": 34,
+      "message_count": 3,
+      "question": "ما هي خدماتكم وكيف يمكنكم مساعدتي؟",
+      "keywords": [
+        "خدمات",
+        "مساعدة",
+        "Services",
+        "Support"
+      ],
+      "sample_messages": [
+        "آه إنتو ايه؟ يعني؟ انت تقدري تساعديني ازاي؟",
+        "انت تقدري تساعديني ازاي؟",
+        "إيه لما بتقوليلي كده؟ هو هو أنتو إيه؟ أو تقدر تساعدوني إزاي مثلا؟"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "message_count": 2,
+      "question": "ما هي الخطوات التالية التي يجب اتباعها بعد هذه المرحلة؟",
+      "keywords": [
+        "خطوات",
+        "Next steps"
+      ],
+      "sample_messages": [
+        "Contin. Ue.",
+        "Next."
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "message_count": 2,
+      "question": "هل يمكنك إظهار المزيد من المعلومات أو التفاصيل؟",
+      "keywords": [
+        "معلومات",
+        "Details"
+      ],
+      "sample_messages": [
+        "Show me.",
+        "Please."
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "message_count": 2,
+      "question": "كيف يمكنني مساعدتك اليوم؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "Yo.",
+        "Hey."
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "message_count": 2,
+      "question": "ما هو الموضوع الذي يتحدث عنه العملاء في رسائلهم؟",
+      "keywords": [
+        "موضوع",
+        "Topic",
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "والله.",
+        "الله أكبر."
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "message_count": 2,
+      "question": "ما هو وايت جورد وأين يقع؟",
+      "keywords": [
+        "وايت جورد",
+        "White Jord"
+      ],
+      "sample_messages": [
+        "طيب كلميني أكتر عن مكان اللي هو.",
+        "إيه طيب ماشي كلميني أكتر عن إيه؟ إيه وايت جورد ده أصل ا."
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "message_count": 2,
+      "question": "ما الذي حدث بالضبط؟",
+      "keywords": [
+        "استفسار",
+        "What happened",
+        "معلومات"
+      ],
+      "sample_messages": [
+        "هو إيه اللي حصل؟",
+        "هو إيه إللي حصل؟ ما تكملي؟"
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "message_count": 2,
+      "question": "هل يمكنني الحصول على معلومات إضافية حول الموضوع الذي استفسرت عنه؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "بالطبع.",
+        "نعم."
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "message_count": 2,
+      "question": "هل يمكنني الحصول على مزيد من المعلومات حول الخدمة المقدمة؟",
+      "keywords": [
+        "استفسار",
+        "service inquiry"
+      ],
+      "sample_messages": [
+        "تمام والله حلو.",
+        "طيب تمام."
+      ]
+    },
+    {
+      "cluster_id": 21,
+      "message_count": 2,
+      "question": "ما هي معلومات الشركة التي يمكنني معرفتها؟",
+      "keywords": [
+        "معلومات الشركة",
+        "company information"
+      ],
+      "sample_messages": [
+        "يعني عايزة عرفيني أكتر عن الشركة؟",
+        "أهلا، عرفيني عنك، أو عرفيني عن الشركة."
+      ]
+    },
+    {
+      "cluster_id": 35,
+      "message_count": 2,
+      "question": "كيف يمكنني مساعدتك اليوم؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "ألو.",
+        "ألو. مساء الخير."
+      ]
+    }
+  ]
+}

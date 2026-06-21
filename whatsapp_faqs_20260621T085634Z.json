@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-06-21T08:56:47.339348+00:00",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "total_messages": 48,
+  "total_clusters": 5,
+  "noise_messages": 18,
+  "total_faqs": 2,
+  "faqs": [
+    {
+      "cluster_id": 2,
+      "message_count": 5,
+      "is_faq": true,
+      "question": "ما هي خدماتكم؟",
+      "user_intent": "يسأل",
+      "summary": "يسأل المستخدمون عن الخدمات التي تقدمها الشركة.",
+      "example_phrases": [
+        "انتوا بتعملوا ايه",
+        "قولي انتو بتعملوا ايه"
+      ],
+      "keywords": [
+        "خدمات",
+        "Services"
+      ],
+      "sample_messages": [
+        "انتوا بتعملوا ايه",
+        "قولي انتو بتعملوا ايه",
+        "انت بتعمل ايه"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "message_count": 3,
+      "is_faq": true,
+      "question": "ما هي حلول الأمن السيبراني التي تقدمها Qualidev مع Sophos؟",
+      "user_intent": "يسأل",
+      "summary": "استفسار عن حلول الأمن السيبراني المقدمة من Qualidev بالتعاون مع Sophos.",
+      "example_phrases": [
+        "What cybersecurity solutions does Qualidev offer with Sophos?",
+        "ما هي حلول الأمن السيبراني التي تقدمها Qualidev مع Sophos؟"
+      ],
+      "keywords": [
+        "الأمن السيبراني",
+        "Cybersecurity"
+      ],
+      "sample_messages": [
+        "What cybersecurity solutions does Qualidev offer with Sophos?",
+        "What Fortinet solutions does Qualidev offer?",
+        "What backup solutions does Qualidev offer?"
+      ]
+    }
+  ]
+}

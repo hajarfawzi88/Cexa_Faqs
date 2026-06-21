@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-06-21T07:27:24.579748+00:00",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "total_messages": 137,
+  "total_clusters": 5,
+  "noise_messages": 57,
+  "faqs": [
+    {
+      "cluster_id": 3,
+      "message_count": 68,
+      "question": "ما هي المعلومات المتاحة عن الشركة وفريق العمل والمنتجات التي تقدمونها؟",
+      "keywords": [
+        "معلومات عن الشركة",
+        "Company information",
+        "فريق العمل",
+        "Team",
+        "منتجات",
+        "Products"
+      ],
+      "sample_messages": [
+        "طب اقولي انتوا عندكم ايه",
+        "احكيلي كده",
+        "اه كلمني عن دوره في الشركة"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "message_count": 4,
+      "question": "كيف يمكنني الحصول على خدمات الطعام أو تنظيم حفلات عيد الميلاد؟",
+      "keywords": [
+        "طعام",
+        "عيد ميلاد",
+        "Food",
+        "Birthday"
+      ],
+      "sample_messages": [
+        "عايزة اكل",
+        "عايز حد كبير",
+        "عايزة اعمل عيد ميلادي"
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "message_count": 3,
+      "question": "ما هي مواعيد العمل الخاصة بكم؟",
+      "keywords": [
+        "مواعيد العمل",
+        "working hours"
+      ],
+      "sample_messages": [
+        "مساء الخير ممكن اسأل علي مواعيد العمل",
+        "انا عايزة اعرف اكتر بس عن مواعيد العمل",
+        "مواعيد العمل"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "message_count": 3,
+      "question": "كيف يمكنني الحصول على اشتراك في Microsoft 365؟",
+      "keywords": [
+        "اشتراك",
+        "Microsoft 365",
+        "subscription",
+        "Microsoft 365"
+      ],
+      "sample_messages": [
+        "عايز subscription ل micrsoft 365",
+        "Microsoft 365 عايز subscription",
+        "طب عايز subscription ل Microsoft"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "message_count": 2,
+      "question": "كيف يمكنني مساعدتك اليوم؟",
+      "keywords": [
+        "استفسار",
+        "Inquiry"
+      ],
+      "sample_messages": [
+        "اهلا وسهلا",
+        "مساءالخير"
+      ]
+    }
+  ]
+}
