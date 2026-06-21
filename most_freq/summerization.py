@@ -4,7 +4,7 @@ import asyncio
 from openai import AsyncAzureOpenAI
 
 
-client = AsyncAzureOpenAI( azure_endpoint="https://cexa-66.openai.azure.com/", api_key="C2yoChAG2d8mBGjUWSUqBuD0OGr7mYpapfe5Ge8rWlHMLQKQ4viGJQQJ99CBACYeBjFXJ3w3AAABACOGclL3", api_version="2023-05-15", )
+client = AsyncAzureOpenAI( azure_endpoint="https://cexa-66.openai.azure.com/", api_key=os.getenv("AZURE_OPENAI_API_KEY"), api_version="2023-05-15", )
 
 async def generate_faq_for_cluster(cluster_messages: list[str]) -> dict:
     messages_text = "\n".join(f"- {message}" for message in cluster_messages)
